@@ -10,9 +10,10 @@ Every AI tool featured on the **GZ AI LABS** YouTube channel—tested hands-on w
 
 | Tool | Category | What It's Best For | Official Link |
 |---|---|---|---|
-| **Higgsfield AI** | Video, Cinema & Image | 30+ AI video/image models (`Seedance 2.5`, `Kling 4.0`, `Veo 3.1`) + `Cinema Studio 4.0` & `MCP` | **[Try Higgsfield AI →](https://higgsfield.ai?fpr=gzzstudios)** |
+| **Higgsfield AI** | Video, Cinema & Image | 30+ AI video/image models (`Seedance 2.5`, `Kling 4.5`, `Happy Wan`) + `Cinema Studio 4.0` & `Editing Room` | **[Try Higgsfield AI →](https://higgsfield.ai?fpr=gzzstudios)** |
 | **ElevenLabs** | Voice, Narration & SFX | Realistic voiceovers, voice cloning, and AI sound-effect generation | **[Try ElevenLabs →](https://try.elevenlabs.io/n9s7pfmjzpq0)** |
 | **OpusClip** | Shorts & Video Repurposing | Turn 1 long YouTube video into viral Shorts, Reels & TikToks with AI reframing & captions | **[Try OpusClip →](https://tolt.link/gzailabs)** |
+| **Suno AI** | AI Music & Song Generation | Generate full original songs, vocals, beats & creator soundtracks from text (with bonus invite credits) | **[Try Suno AI →](https://suno.com/invite/@icephonkyou)** |
 
 ---
 
